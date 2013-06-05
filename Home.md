@@ -4,13 +4,17 @@ During our testing we will need to try tracking the issues that are found. It wo
 
 #### Rules
 
-* Check for duplicate issues first, if there is a duplicate issue, add a comment to that.
-* Don't assign it to me yet, I will be managing the queue and may need to assign it to other users.
-* For this initial launch, use the v1.0.0 milestone.
+* Check for duplicate issues first.
+  * If there is a duplicate issue, add a comment to that.
+* Don't assign me issues, I will take care of assigning it to the right people.
+* For this initial launch, use the *v1.0.0* milestone.
 * Apply labels:
   * Critical Importance
-  * Medium Importance  
+    * Unable to use.
+  * Medium Importance
+    * Difficult to use. Looks really bad and doesn't look like the rest of the design.  
   * Low Importance
+    * Worth fixing, but not going to block a user from using the product.
   * etc. don't be afraid to add new labels, but look at which ones already make sense.
 
 #### Markdown template
