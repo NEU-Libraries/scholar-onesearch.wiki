@@ -16,7 +16,7 @@ In our first early implementation, we only authored a few lines of CSS to overri
 
 ### Leveraging Open-Source Technology
 
-With the relative short deadline before release, it would have been nearly impossible to drastically change the user-experience without the help of open-source projects. We implemented from the Front-End framework from Twitter called [Bootstrap](http://twitter.github.io/bootstrap/). The project was customized through using the project's preferred CSS preprocessor [LESS](http://lesscss.org/). Without the aid of a CSS Preprocessor the stylesheets would have been unmaintainable and the complex CSS selectors would have been nearly impossible. [Recess](http://twitter.github.io/recess/) was used to help enhance LESS by compiling and ordering the CSS properties with best practices automatically.
+With the relatively short deadline before release, it would have been nearly impossible to drastically change the user-experience without the help of open-source projects. We implemented from the Front-End framework from Twitter called [Bootstrap](http://twitter.github.io/bootstrap/). The project was customized through using the project's preferred CSS preprocessor [LESS](http://lesscss.org/). Without the aid of a CSS Preprocessor the stylesheets would have been unmaintainable and the complex CSS selectors would have been nearly impossible. [Recess](http://twitter.github.io/recess/) was used to help enhance LESS by compiling and ordering the CSS properties with best practices automatically.
 
     // LESS before being compiled to CSS
 
