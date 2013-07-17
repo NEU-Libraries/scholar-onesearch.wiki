@@ -8,7 +8,7 @@ Scholar OneSearch also improves upon some of the features in the standard Primo 
 
 ### Constraints of default design
 
-The default front-end, the html, javascript and CSS delivered to the browser, greatly limited the amount of customization. In our first early implementation, we only authored a few lines of code to override the default design. Through our user testing we realized that we might need to do a drastic overhaul of the CSS. While starting the design process the decision to include the original CSS at all was heavily weighed in, since the default CSS took a great amount of specificity in the CSS selectors to override. We have implement this first design with the inclusion for the reasoning of avoiding the possible issues of not having any fallback for unforeseen and tested features where there was no CSS and left the user with a non-functioning design.
+The default front-end, the html, javascript and CSS delivered to the browser, greatly limited the amount of customization. In our first early implementation, we only authored a few lines of code to override the default design. Through our user testing we realized that we might need to do a drastic overhaul of the CSS. While starting the design process the decision to include the original CSS at all was heavily weighed in, since the default CSS took a great amount of specificity in the CSS selectors to override. We have implemented this first design with the inclusion for the reasoning of avoiding the possible issues of not having any fallback for unforeseen and tested features where there was no CSS and left the user with a non-functioning design.
 
 ### Leveraging Open-Source Technology
 
