@@ -69,7 +69,7 @@ Further modifications were made to the HTML through the use of [jQuery](). The j
 
 ### Working together for a better Primo
 
-The Northeastern Libraries wants to continue to make Primo and Scholar OneSearch better through collaboration with others in the Primo user community. This means making the code available for you to use with Primo at your library. Even though we there is more work that needs to be done, we are following the "Release early, and release often" iterative approach. If you are interested in implementing this code, please help contribute back improvements. Even submitting and fixing issues that you have found in a copy of the code would be beneficial to any adopting institutions. You can view and work on the code through our public repository at [nu-lts/scholar-onesearch](https://github.com/nu-lts/scholar-onesearch).
+The Northeastern Libraries wants to continue to make Primo and Scholar OneSearch better through collaboration with others in the Primo user community. This means making the code available for you to use with Primo at your library. Even though there is more work that needs to be done, we are following the "Release early, and release often" iterative approach. If you are interested in implementing this code, please help contribute back improvements. Even submitting and fixing issues that you have found in a copy of the code would be beneficial to any adopting institutions. You can view and work on the code through our public repository at [nu-lts/scholar-onesearch](https://github.com/nu-lts/scholar-onesearch).
 
 
 #### Ways to contribute
