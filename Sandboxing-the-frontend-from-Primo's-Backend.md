@@ -37,3 +37,10 @@ Each task has the exact directory corresponding the the primo backend configurat
   * `http://onesearch-test.library.northeastern.edu/primo_library/libweb/action/search.do?vid=NUstaging`
 * [Production View - http://bit.ly/sos-prod](http://bit.ly/sos-prod)
   * `http://onesearch-test.library.northeastern.edu/primo_library/libweb/action/search.do?vid=NU`
+
+
+### As @nestochan put it
+
+* NUdev: You mix the batter --- READ can peek in at the cake in the oven while it cooks (if desired).
+* NUstaging: READ can start poking into the cake with broom straws to check done-ness here.
+* NU:  is the steadfast soldier view.
