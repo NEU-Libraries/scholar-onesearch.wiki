@@ -1,3 +1,7 @@
+## Contents
+
+* [Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
+
 ### Report an issue
 
 During our testing we will need to try tracking the issues that are found. It would be impossible for me, Steven, to find all of them, so this is where I need your help. 
