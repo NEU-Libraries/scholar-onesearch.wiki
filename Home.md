@@ -2,16 +2,53 @@
 
 * [Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
 
-### Report an issue
+Link to newUI in production:
+ 
+http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
+ 
+Link to newUI in staging:
+ 
+http://northeastern-primostaging.hosted.exlibrisgroup.com/primo-explore/search?vid=NU
 
-During our testing we will need to try tracking the issues that are found. It would be impossible for me, Steven, to find all of them, so this is where I need your help. 
+#### List of libraries with new Primo UI implemented
+
+(Sorry everyone, Ex Libris sent us the library's home page instead of the library's Primo URL. You may have to click around.)
+
+Boston University
+http://buprimo.hosted.exlibrisgroup.com/primo-explore/search?institution=BOSU&vid=BU
+Carleton College
+https://apps.carleton.edu/campus/library/
+St. Olaf College
+http://www.stolaf.edu/library
+California State University San Marcos
+https://biblio.csusm.edu/
+Colorado School of Mines
+http://library.mines.edu/
+Tennessee Technological University
+https://www.tntech.edu/library
+Buckinghamshire New University
+http://bucks.ac.uk/home_eu_students/library
+Cambridge University
+http://www.lib.cam.ac.uk/
+Edinburgh Napier University
+http://my.napier.ac.uk/library/Pages/Library.aspx
+University of Surrey
+http://www.surrey.ac.uk/library/
+Sussex University
+http://www.sussex.ac.uk/library
+University of East London
+https://www.uel.ac.uk/Discover/Library
+
+#### Other useful links
+
+Configuring the new UI using the backoffice (Ex libris knowledgebase)
+http://knowledge.exlibrisgroup.com/Primo/Product_Documentation/New_Primo_Interface/Back_Office_Configuration_for_New_UI
 
 #### Rules
 
 * Check for duplicate issues first.
   * If there is a duplicate issue, add a comment to that.
 * Don't assign me issues, I will take care of assigning it to the right people.
-* For this initial launch, use the *v1.0.0* milestone.
 * Apply labels:
   * Critical Importance
      * Unable to use.
