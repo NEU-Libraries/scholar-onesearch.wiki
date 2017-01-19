@@ -41,6 +41,8 @@ http://my.napier.ac.uk/library/Pages/Library.aspx
 http://www.surrey.ac.uk/library/
 * Sussex University
 http://www.sussex.ac.uk/library
+*Tarrant County College
+https://primo-pmtna01.hosted.exlibrisgroup.com/primo-explore/search?institution=TCCDALMA&vid=TCCD2017
 * University of East London
 https://www.uel.ac.uk/Discover/Library
 
