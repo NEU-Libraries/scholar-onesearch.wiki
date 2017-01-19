@@ -1,7 +1,5 @@
 ## Contents
 
-* [Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
-
 Link to newUI in production:
  
 http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
@@ -10,39 +8,43 @@ Link to newUI in staging:
  
 http://northeastern-primostaging.hosted.exlibrisgroup.com/primo-explore/search?vid=NU
 
-#### List of libraries with new Primo UI implemented
-
-(Sorry everyone, Ex Libris sent us the library's home page instead of the library's Primo URL. You may have to click around.)
-
-Boston University
-http://buprimo.hosted.exlibrisgroup.com/primo-explore/search?institution=BOSU&vid=BU
-Carleton College
-https://apps.carleton.edu/campus/library/
-St. Olaf College
-http://www.stolaf.edu/library
-California State University San Marcos
-https://biblio.csusm.edu/
-Colorado School of Mines
-http://library.mines.edu/
-Tennessee Technological University
-https://www.tntech.edu/library
-Buckinghamshire New University
-http://bucks.ac.uk/home_eu_students/library
-Cambridge University
-http://www.lib.cam.ac.uk/
-Edinburgh Napier University
-http://my.napier.ac.uk/library/Pages/Library.aspx
-University of Surrey
-http://www.surrey.ac.uk/library/
-Sussex University
-http://www.sussex.ac.uk/library
-University of East London
-https://www.uel.ac.uk/Discover/Library
+[Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
 
 #### Other useful links
 
 Configuring the new UI using the backoffice (Ex libris knowledgebase)
 http://knowledge.exlibrisgroup.com/Primo/Product_Documentation/New_Primo_Interface/Back_Office_Configuration_for_New_UI
+
+
+
+#### List of libraries with new Primo UI implemented
+
+* Boston University
+http://buprimo.hosted.exlibrisgroup.com/primo-explore/search?institution=BOSU&vid=BU
+* Carleton College
+https://apps.carleton.edu/campus/library/
+* St. Olaf College
+http://www.stolaf.edu/library
+* California State University San Marcos
+https://biblio.csusm.edu/
+* Colorado School of Mines
+http://library.mines.edu/
+* Tennessee Technological University
+https://www.tntech.edu/library
+* Buckinghamshire New University
+http://bucks.ac.uk/home_eu_students/library
+* Cambridge University
+http://www.lib.cam.ac.uk/
+* Edinburgh Napier University
+http://my.napier.ac.uk/library/Pages/Library.aspx
+* University of Surrey
+http://www.surrey.ac.uk/library/
+* Sussex University
+http://www.sussex.ac.uk/library
+* University of East London
+https://www.uel.ac.uk/Discover/Library
+
+
 
 #### Rules
 
