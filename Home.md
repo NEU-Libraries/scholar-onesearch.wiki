@@ -1,12 +1,13 @@
 ## Contents
 
-Link to newUI in production:
+Link to newUI in production (use this to test myAccount functionality):
  
 http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
+
  
-Link to newUI in staging:
+Link to newUI in staging (as of January 20):
  
-http://northeastern-primostaging.hosted.exlibrisgroup.com/primo-explore/search?vid=NU
+http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
 
 [Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
 
