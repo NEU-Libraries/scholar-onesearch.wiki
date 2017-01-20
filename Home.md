@@ -1,21 +1,21 @@
-## Contents
+## Working with Primo
 
 Link to newUI in production (use this to test myAccount functionality):
  
 http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
 
- 
 Link to newUI in staging (as of January 20):
  
 http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
 
-[Sandboxing the frontend from Primo's Backend](https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend)
 
 #### Other useful links
 
 Configuring the new UI using the backoffice (Ex libris knowledgebase)
 http://knowledge.exlibrisgroup.com/Primo/Product_Documentation/New_Primo_Interface/Back_Office_Configuration_for_New_UI
 
+Sandboxing the frontend from Primo's Backend
+https://github.com/NEU-Libraries/scholar-onesearch/wiki/Sandboxing-the-frontend-from-Primo's-Backend
 
 
 #### List of libraries with new Primo UI implemented
