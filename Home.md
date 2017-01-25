@@ -6,7 +6,7 @@ http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
 
 New UI in staging (as of January 20):
  
-<a href="http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev" target="_blank">http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev</a>
+http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
 
 
 #### Other useful links
