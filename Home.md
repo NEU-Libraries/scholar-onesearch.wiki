@@ -1,12 +1,12 @@
 ## Working with Primo
 
-Link to newUI in production (use this to test myAccount functionality):
+New UI in production (use this to test myAccount functionality):
  
 http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
 
-Link to newUI in staging (as of January 20):
+New UI in staging (as of January 20):
  
-http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
+<a href="http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev" target ="_blank">http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev</a>
 
 
 #### Other useful links
