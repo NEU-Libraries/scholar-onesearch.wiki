@@ -8,6 +8,8 @@ New UI in staging (as of January 20):
  
 http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
 
+Clean view, old UI (or swap in vid=NU_CLEAN to the URL's above)
+http://onesearch.library.northeastern.edu/primo_library/libweb/action/search.do?vid=NU_CLEAN
 
 #### Other useful links
 
