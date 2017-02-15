@@ -4,9 +4,9 @@ New UI in production (use this to test myAccount functionality):
  
 http://onesearch.library.northeastern.edu/primo-explore/search?vid=NU
 
-New UI in staging (as of January 20):
+New UI in staging (as of Feb. 15):
  
-http://northeastern-primo-sandbox.hosted.exlibrisgroup.com/primo-explore?vid=NUdev
+http://northeastern-primostaging.hosted.exlibrisgroup.com/primo-explore/search?vid=NUdev&sortby=rank&lang=en_US
 
 Clean view, old UI (or swap in vid=NU_CLEAN to the URL's above)
 http://onesearch.library.northeastern.edu/primo_library/libweb/action/search.do?vid=NU_CLEAN
